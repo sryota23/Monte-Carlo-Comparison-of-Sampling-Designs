@@ -4,6 +4,8 @@ How well can a sample of 100 students estimate average weekly study hours in a p
 
 [Research walkthrough](STUDY.md) · [Presentation slides (.pptx)](STAT410_Project7.pptx) · [Analysis code (.R)](FinalProject.R)
 
+The [population dataset](data/population.csv) contains one row per simulated student. The R script generates these 1,000 records using seed 410. Each row gives a synthetic student ID, academic year, weekly study hours, and position in the repeating 10-student cycle.
+
 ## Reproduce the analysis
 
 From the repository directory, run:
