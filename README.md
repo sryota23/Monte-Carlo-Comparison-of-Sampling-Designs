@@ -2,7 +2,7 @@
 
 How well can a sample of 100 students estimate average weekly study hours in a population of 1,000? This STAT 410 project compares simple random sampling with and without replacement, proportional and Neyman stratified allocation, and systematic sampling on shuffled and periodic lists.
 
-[Presentation slides (.pptx)](STAT410_Project7.pptx) · [Analysis code (.R)](FinalProject.R)
+[Research walkthrough](STUDY.md) · [Presentation slides (.pptx)](STAT410_Project7.pptx) · [Analysis code (.R)](FinalProject.R)
 
 ## Reproduce the analysis
 
